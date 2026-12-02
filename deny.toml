@@ -10,6 +10,10 @@ all-features = true
 [advisories]
 # Only used when running `cargo deny check` locally without arguments.
 yanked = "deny"
+ignore = [
+    # See .cargo/audit.toml for why this one is not reachable.
+    { id = "RUSTSEC-2026-0620", reason = "AVX-512 backend of curve25519-dalek 4.1.3 is nightly-only; ejsonkms builds on stable and only uses X25519" },
+]
 
 [licenses]
 # Every dependency must be available under at least one of these.
