@@ -3,28 +3,28 @@
 class Ejsonkms < Formula
   desc "Manage encrypted secrets using EJSON & AWS KMS"
   homepage "https://github.com/runlevel5/ejsonkms-rs"
-  version "3.1.0"
+  version "3.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/runlevel5/ejsonkms-rs/releases/download/v#{version}/ejsonkms-#{version}-aarch64-apple-darwin.tar.xz"
-      sha256 "9c1cf53f7550faff4d64180377917e6c4c394714d00e1cce18f83fe36d38f495"
+      sha256 "e8b892e49cd219a6ffc9e7c3b45155958a0fc1a8728af1c05acbd9df17bbfa65"
     end
     on_intel do
       url "https://github.com/runlevel5/ejsonkms-rs/releases/download/v#{version}/ejsonkms-#{version}-x86_64-apple-darwin.tar.xz"
-      sha256 "633ce1693ec02503189092c65c9b1921e8d78f3e15276bbce8a7195822d0cc84"
+      sha256 "bc443f08616e5ba171790766c75b100b2bf1ca5d32dffc831a0febefd5cb8dd2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/runlevel5/ejsonkms-rs/releases/download/v#{version}/ejsonkms-#{version}-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "309de24eb49e0d863478f2b01f0989537c404a2984456c7c12090ebc00c0cbc2"
+      sha256 "0d877b179be3f1f28ba9236a605c6c4016e1fc348f69ad437df45c8aee5048bb"
     end
     on_intel do
       url "https://github.com/runlevel5/ejsonkms-rs/releases/download/v#{version}/ejsonkms-#{version}-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "db6f13c26e5f9fa27bf55668e43312e608e337f578a8fa8e3b40250ff57c233e"
+      sha256 "fc4aab32ae364c9f4cc931fb86f6a65c6eb583ed739eaff74315d6243c3a5f1e"
     end
   end
 
