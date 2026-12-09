@@ -923,9 +923,9 @@ checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
 
 [[package]]
 name = "ejson"
-version = "2.0.0"
+version = "2.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f264e68d7b728c32ac4aecaceef8aa453bef815653e23c7709061f4483edcc52"
+checksum = "aa69a6d5777d70b7da6e9910fc7f321fd64e03d81e995a2c0b421bdd49de8466"
 dependencies = [
  "base64",
  "chacha20poly1305",

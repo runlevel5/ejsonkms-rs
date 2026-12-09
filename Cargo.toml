@@ -13,7 +13,7 @@ keywords = ["encryption", "secrets", "json", "kms", "aws"]
 categories = ["cryptography", "command-line-utilities"]
 
 [dependencies]
-ejson = "2.0"
+ejson = "2.1"
 
 # AWS KMS
 # default-features = false drops aws-sdk-kms's legacy TLS stack (hyper 0.14,
